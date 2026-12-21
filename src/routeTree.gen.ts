@@ -10,33 +10,141 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdminRouteImport } from './routes/admin'
+import { Route as BuscaRouteImport } from './routes/busca'
+import { Route as ContactoRouteImport } from './routes/contacto'
+import { Route as FaqRouteImport } from './routes/faq'
+import { Route as SearchRouteImport } from './routes/search'
+import { Route as ColecaoSlugRouteImport } from './routes/colecao.$slug'
+import { Route as ProductoIdRouteImport } from './routes/producto.$id'
+import { Route as ApiPublicAppmaxWebhookRouteImport } from './routes/api/public/appmax-webhook'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const AdminRoute = AdminRouteImport.update({
+  id: '/admin',
+  path: '/admin',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const BuscaRoute = BuscaRouteImport.update({
+  id: '/busca',
+  path: '/busca',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ContactoRoute = ContactoRouteImport.update({
+  id: '/contacto',
+  path: '/contacto',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const FaqRoute = FaqRouteImport.update({
+  id: '/faq',
+  path: '/faq',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const SearchRoute = SearchRouteImport.update({
+  id: '/search',
+  path: '/search',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ColecaoSlugRoute = ColecaoSlugRouteImport.update({
+  id: '/colecao/$slug',
+  path: '/colecao/$slug',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ProductoIdRoute = ProductoIdRouteImport.update({
+  id: '/producto/$id',
+  path: '/producto/$id',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const ApiPublicAppmaxWebhookRoute = ApiPublicAppmaxWebhookRouteImport.update({
+  id: '/api/public/appmax-webhook',
+  path: '/api/public/appmax-webhook',
+  getParentRoute: () => rootRouteImport,
+} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/busca': typeof BuscaRoute
+  '/contacto': typeof ContactoRoute
+  '/faq': typeof FaqRoute
+  '/search': typeof SearchRoute
+  '/colecao/$slug': typeof ColecaoSlugRoute
+  '/producto/$id': typeof ProductoIdRoute
+  '/api/public/appmax-webhook': typeof ApiPublicAppmaxWebhookRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/busca': typeof BuscaRoute
+  '/contacto': typeof ContactoRoute
+  '/faq': typeof FaqRoute
+  '/search': typeof SearchRoute
+  '/colecao/$slug': typeof ColecaoSlugRoute
+  '/producto/$id': typeof ProductoIdRoute
+  '/api/public/appmax-webhook': typeof ApiPublicAppmaxWebhookRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/admin': typeof AdminRoute
+  '/busca': typeof BuscaRoute
+  '/contacto': typeof ContactoRoute
+  '/faq': typeof FaqRoute
+  '/search': typeof SearchRoute
+  '/colecao/$slug': typeof ColecaoSlugRoute
+  '/producto/$id': typeof ProductoIdRoute
+  '/api/public/appmax-webhook': typeof ApiPublicAppmaxWebhookRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/'
+  fullPaths:
+    | '/'
+    | '/admin'
+    | '/busca'
+    | '/contacto'
+    | '/faq'
+    | '/search'
+    | '/colecao/$slug'
+    | '/producto/$id'
+    | '/api/public/appmax-webhook'
   fileRoutesByTo: FileRoutesByTo
-  to: '/'
-  id: '__root__' | '/'
+  to:
+    | '/'
+    | '/admin'
+    | '/busca'
+    | '/contacto'
+    | '/faq'
+    | '/search'
+    | '/colecao/$slug'
+    | '/producto/$id'
+    | '/api/public/appmax-webhook'
+  id:
+    | '__root__'
+    | '/'
+    | '/admin'
+    | '/busca'
+    | '/contacto'
+    | '/faq'
+    | '/search'
+    | '/colecao/$slug'
+    | '/producto/$id'
+    | '/api/public/appmax-webhook'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdminRoute: typeof AdminRoute
+  BuscaRoute: typeof BuscaRoute
+  ContactoRoute: typeof ContactoRoute
+  FaqRoute: typeof FaqRoute
+  SearchRoute: typeof SearchRoute
+  ColecaoSlugRoute: typeof ColecaoSlugRoute
+  ProductoIdRoute: typeof ProductoIdRoute
+  ApiPublicAppmaxWebhookRoute: typeof ApiPublicAppmaxWebhookRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -48,11 +156,75 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/admin': {
+      id: '/admin'
+      path: '/admin'
+      fullPath: '/admin'
+      preLoaderRoute: typeof AdminRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/busca': {
+      id: '/busca'
+      path: '/busca'
+      fullPath: '/busca'
+      preLoaderRoute: typeof BuscaRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/contacto': {
+      id: '/contacto'
+      path: '/contacto'
+      fullPath: '/contacto'
+      preLoaderRoute: typeof ContactoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/faq': {
+      id: '/faq'
+      path: '/faq'
+      fullPath: '/faq'
+      preLoaderRoute: typeof FaqRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/search': {
+      id: '/search'
+      path: '/search'
+      fullPath: '/search'
+      preLoaderRoute: typeof SearchRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/colecao/$slug': {
+      id: '/colecao/$slug'
+      path: '/colecao/$slug'
+      fullPath: '/colecao/$slug'
+      preLoaderRoute: typeof ColecaoSlugRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/producto/$id': {
+      id: '/producto/$id'
+      path: '/producto/$id'
+      fullPath: '/producto/$id'
+      preLoaderRoute: typeof ProductoIdRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/api/public/appmax-webhook': {
+      id: '/api/public/appmax-webhook'
+      path: '/api/public/appmax-webhook'
+      fullPath: '/api/public/appmax-webhook'
+      preLoaderRoute: typeof ApiPublicAppmaxWebhookRouteImport
+      parentRoute: typeof rootRouteImport
+    }
   }
 }
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdminRoute: AdminRoute,
+  BuscaRoute: BuscaRoute,
+  ContactoRoute: ContactoRoute,
+  FaqRoute: FaqRoute,
+  SearchRoute: SearchRoute,
+  ColecaoSlugRoute: ColecaoSlugRoute,
+  ProductoIdRoute: ProductoIdRoute,
+  ApiPublicAppmaxWebhookRoute: ApiPublicAppmaxWebhookRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

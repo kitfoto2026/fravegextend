@@ -1,0 +1,100 @@
+[
+  {
+    "capability": "code",
+    "source": "TanStack storefront, search, collections, products, FAQ, contact and admin",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "schema",
+    "source": "Seven application tables and atomic AppMax confirmation function",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "records",
+    "source": "No database export supplied; bundled catalog retained",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "auth identities",
+    "source": "Shared administrator password; no customer account flow detected",
+    "outcome": "migrate",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "authorization",
+    "source": "Server-only administrator cookie and private configuration",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "uploaded file bytes",
+    "source": "Existing CDN asset pointers and public favicon",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "external providers",
+    "source": "AppMax; Meta and Google tracking; public IP location services",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "public endpoints",
+    "source": "POST /api/public/appmax-webhook",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "callbacks",
+    "source": "No source-auth callbacks detected",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "webhooks",
+    "source": "AppMax signature verification",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "schedules",
+    "source": "No scheduled application handlers detected",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "secrets",
+    "source": "ADMIN_PASSWORD and INTEGRATION_ENCRYPTION_KEY plus integration credentials",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "cutover",
+    "source": "Update AppMax webhook URL after publishing",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  },
+  {
+    "capability": "verification",
+    "source": "Build, tests, storefront and Cloud persistence",
+    "outcome": "preserve",
+    "status": "pending",
+    "next_action": "Inspect and migrate"
+  }
+]
