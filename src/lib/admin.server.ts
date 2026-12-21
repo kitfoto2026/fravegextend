@@ -24,7 +24,7 @@ export function startSession() {
   setCookie(COOKIE, exp + "." + sign(exp), {
     httpOnly: true,
     secure: true,
-    sameSite: "lax",
+    sameSite: "none",
     path: "/",
     maxAge: MAX_AGE,
   });
@@ -35,8 +35,8 @@ export function endSession() {
 export function isAdmin() {
   const raw = getCookie(COOKIE);
   if (!raw) return false;
-  const [exp, sig] = raw.split(".");
-  if (!exp || !sig || Number(exp) < Date.now()) return false;
+  const [exp, sig, extra] = raw.split(".");
+  if (!exp || !sig || extra || !/^\d+$/.test(exp) || !Number.isFinite(Number(exp)) || Number(exp) <= Date.now()) return false;
   return same(sig, sign(exp));
 }
 export function requireAdmin() {

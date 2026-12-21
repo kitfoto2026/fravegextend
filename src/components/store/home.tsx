@@ -6,10 +6,15 @@ import { ProductCard } from "./product-card";
 import { Benefits, Plain, StoreLayout } from "./chrome";
 function Hero() {
   const [active, setActive] = useState(0);
+  const [playing, setPlaying] = useState(false);
   useEffect(() => {
+    setPlaying(!window.matchMedia("(prefers-reduced-motion: reduce)").matches);
+  }, []);
+  useEffect(() => {
+    if (!playing) return;
     const interval = setInterval(() => setActive((a) => (a + 1) % banners.length), 5000);
     return () => clearInterval(interval);
-  }, []);
+  }, [playing]);
   return (
     <section className="fv-hero">
       <div className="fv-hero__trilha">
@@ -35,11 +40,14 @@ function Hero() {
           <Plain
             key={banner}
             className={active === i ? "on" : ""}
-            onClick={() => setActive(i)}
+            onClick={() => { setActive(i); setPlaying(false); }}
             aria-label={"Banner " + (i + 1)}
             aria-pressed={active === i}
           />
         ))}
+        <Plain onClick={() => setPlaying((value) => !value)}>
+          {playing ? "Pausar banners" : "Reproducir banners"}
+        </Plain>
       </div>
     </section>
   );

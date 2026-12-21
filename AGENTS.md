@@ -28,3 +28,7 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Migration architecture
+- Preserve the imported TanStack storefront and target-pinned framework packages; Lovable Cloud owns application data, while AppMax and existing advertising integrations retain their provider boundaries.
+- Administrator access uses the owner's explicit password-only requirement: verify the server secret and a signed HttpOnly cookie on every privileged operation, never client-side credentials.
