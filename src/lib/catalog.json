@@ -7449,5 +7449,57 @@
     "rating": 4.8,
     "reviewsCount": 364,
     "description": "Celular Motorola E15 Fresh Lavender. Producto original con garantía oficial. Envío gratis a todo el país y hasta 12 cuotas sin interés."
+  },
+  {
+    "id": "makita-taladro-18v-maletin-aluminio",
+    "brand": "MAKITA",
+    "name": "Taladro Percutor Inalámbrico Makita 18V + Maletín de Aluminio con Cajón y Accesorios",
+    "image": "/__l5e/assets-v1/b4379e9a-a495-4b78-9077-f07fa3c639c3/makita-taladro-maletin.png",
+    "images": [
+      "/__l5e/assets-v1/b4379e9a-a495-4b78-9077-f07fa3c639c3/makita-taladro-maletin.png"
+    ],
+    "price": 27990,
+    "discount": 72,
+    "specTitle": "Makita 18V LXT",
+    "description": "Kit profesional Makita con taladro percutor inalámbrico de 18V, 2 baterías de ion litio de 3.0 Ah y cargador rápido DC18RC. Todo viene organizado en un robusto maletín de aluminio con cajón deslizable que contiene puntas, brocas, destornilladores, cinta métrica y accesorios para cualquier trabajo en casa o en obra.",
+    "specs": [
+      {
+        "title": "Características generales",
+        "items": [
+          {
+            "label": "Marca",
+            "value": "Makita"
+          },
+          {
+            "label": "Voltaje",
+            "value": "18V LXT"
+          },
+          {
+            "label": "Baterías",
+            "value": "2 x 3.0 Ah ion litio"
+          },
+          {
+            "label": "Cargador",
+            "value": "Rápido DC18RC"
+          },
+          {
+            "label": "Mandril",
+            "value": "13 mm sin llave"
+          },
+          {
+            "label": "Función",
+            "value": "Percutor y atornillador"
+          },
+          {
+            "label": "Maletín",
+            "value": "Aluminio con cajón deslizable"
+          },
+          {
+            "label": "Incluye",
+            "value": "Puntas, brocas, destornilladores y cinta métrica"
+          }
+        ]
+      }
+    ]
   }
 ]
