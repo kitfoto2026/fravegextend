@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useRef, useState } from "react";
-import { Clock, ChevronLeft, ChevronRight, X, PartyPopper, Tag } from "lucide-react";
+import { Clock, ChevronLeft, ChevronRight, X, PartyPopper } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { Switch } from "@/components/ui/switch";
 import { trackViewContent } from "@/lib/tracking";
 import { BuyButton } from "./buy-button";
 import { money } from "@/lib/store-data";
@@ -165,28 +164,6 @@ export function ProductPage({ product }: { product: Product }) {
         )}
         <p className="product-price">{money(p.price)}</p>
         <p className="product-tax">Precio s/imp. nac. {money(Math.round(p.price * 0.826))}</p>
-        <div className="product-coupon" role="group" aria-label="Cupón de descuento">
-          <div className="product-coupon__info">
-            <span className="product-coupon__icon" aria-hidden="true">
-              <Tag size={16} />
-            </span>
-            <div>
-              <strong>{p.coupon ? `Cupón ${p.coupon} activado` : "Cupón activado"}</strong>
-              <small>Aplicado automáticamente en tu compra</small>
-            </div>
-          </div>
-          <label className="product-coupon__control" htmlFor="product-coupon-switch">
-            <span className="product-coupon__state">Activado</span>
-            <Switch
-              id="product-coupon-switch"
-              className="product-coupon__switch"
-              checked
-              disabled
-              onCheckedChange={() => {}}
-              aria-label="Cupón de descuento siempre activado"
-            />
-          </label>
-        </div>
         <div ref={buyRef}>
           <BuyButton product={p} className="product-buy" />
         </div>
